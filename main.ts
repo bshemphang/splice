@@ -45,22 +45,22 @@ const CLIP: ClipSpec = {
   hookLines: ["HE STOLE HER SCOOTER", "HE FELT BAD INSTANTLY"],
   pitchLines: [
     "Make clips like this with AI",
-    "and earn money on make.fun",
-    "make.fun/bounty/gta6-clipper-01",
+    "and earn money in the competition",
+    "the platform/bounty/gta6-clipper-01",
   ],
-  playCode: "makefun-rain-grain-bistro",
-  bountyPage: "https://make.fun/bounty/gta6-clipper-01",
+  playCode: "entry-rain-grain-bistro",
+  bountyPage: "
 };
 
 const YOUTUBE_URL =
   /^https:\/\/(www\.|m\.)?(youtube\.com\/(shorts\/|watch\?v=)|youtu\.be\/)[A-Za-z0-9_-]{11}($|[?&#])/;
 
-function botDir(): string {
-  return process.env.MAKEFUN_BOT_DIR ?? dirname(fileURLToPath(import.meta.url));
+function botDir: string {
+  return process.env.entrykit_BOT_DIR ?? dirname(fileURLToPath(import.meta.url));
 }
 
-function outputDir(): string {
-  return process.env.MAKEFUN_OUTPUT_DIR ?? "out";
+function outputDir: string {
+  return process.env.entrykit_OUTPUT_DIR ?? "out";
 }
 
 function verifyClip(root: string): Verification {
@@ -96,7 +96,7 @@ function verifyClip(root: string): Verification {
     result.checksFailed.push("ffprobe not available or failed on the clip file");
     return result;
   }
-  const duration = probe.format?.duration ? Number(probe.format.duration) : NaN;
+  const duration = probe.format?.duration ? Number(probe.format.duration): NaN;
   if (Number.isFinite(duration)) {
     result.durationSeconds = duration;
     if (Math.abs(duration - CLIP.durationSeconds) < 0.5) {
@@ -131,9 +131,9 @@ function verifyClip(root: string): Verification {
   return result;
 }
 
-function main(): void {
-  const root = botDir();
-  const out = outputDir();
+function main: void {
+  const root = botDir;
+  const out = outputDir;
   mkdirSync(out, { recursive: true });
 
   const videoPath = join(root, "VIDEO.json");
@@ -167,4 +167,4 @@ function main(): void {
   console.log(JSON.stringify(manifest, null, 2));
 }
 
-main();
+main;

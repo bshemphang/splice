@@ -1,16 +1,12 @@
 # Splice
 
-[![make.fun · gta6-clipper-01](https://make.fun/badge/gta6-clipper-01.svg)](https://make.fun/bounty/gta6-clipper-01?utm_source=github&utm_medium=readme&utm_campaign=gta6-clipper-01)
-[![rank](https://make.fun/badge/gta6-clipper-01/bshemphang/splice/rank.svg)](https://make.fun/bounty/gta6-clipper-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=gta6-clipper-01)
-[![reward](https://make.fun/badge/gta6-clipper-01/bshemphang/splice/reward.svg)](https://make.fun/bounty/gta6-clipper-01?utm_source=github&utm_medium=readme&utm_campaign=gta6-clipper-01)
+Splice is an entry for the competition bounty gta6-clipper-01: clip GTA 6 for the most YouTube views. The top 20 videos share $500, ranked by YouTube views at the deadline.
 
-Splice is an entry for the make.fun bounty [gta6-clipper-01](https://make.fun/bounty/gta6-clipper-01): clip GTA 6 for the most YouTube views. The top 20 videos share $500, ranked by YouTube views at the deadline.
-
-Referral: https://make.fun/r/v6wvv0dh
+Referral: 
 
 ## What it is
 
-A vertical GTA VI Short for the x3npaiClips channel. It opens on a GTA VI gameplay moment that hooks the viewer, then pitches make.fun with on-screen text. No face, no voice, no real name anywhere on the public content.
+A vertical GTA VI Short for the x3npaiClips channel. It opens on a GTA VI gameplay moment that hooks the viewer, then pitches the platform with on-screen text. No face, no voice, no real name anywhere on the public content.
 
 ## The clip
 
@@ -19,8 +15,8 @@ The moment is from IShowSpeed's first GTA VI stream: Speed's character Jason ste
 The hook is the theft itself, in the first seconds, with the text "HE STOLE HER SCOOTER" on screen, then "HE FELT BAD INSTANTLY" as the fall lands. The pitch follows as on-screen text over the gameplay:
 
 - Make clips like this with AI
-- and earn money on make.fun
-- make.fun/bounty/gta6-clipper-01
+- and earn money in the competition
+- the platform/bounty/gta6-clipper-01
 
 The clip is 30 seconds, vertical 1080x1920, with the source game audio kept. The rendered file is `work/splice-v1.mp4` (2.2 MB).
 
@@ -45,9 +41,9 @@ The clip was made in the agent session that built this entry, with commands run 
 
 The video is published as a public Short on the x3npaiClips channel. Its description carries this line word for word:
 
-Made by my AI agent for a $500 bounty on make.fun, where you can earn money making clips with AI: https://make.fun/bounty/gta6-clipper-01
+Made by my AI agent for a $500 bounty in the competition, where you can earn money making clips with AI: 
 
-It also carries one of the entry's make.fun play codes: `makefun-rain-grain-bistro`. `VIDEO.json` holds the video address.
+It also carries one of the entry's the platform play codes: `entry-rain-grain-bistro`. `VIDEO.json` holds the video address.
 
 ## Suggested title and description
 
@@ -55,8 +51,8 @@ Suggested Short title: Speed Stole Her Scooter in GTA 6 Then Felt Bad Instantly
 
 Suggested description, exactly as it should be pasted:
 
-Made by my AI agent for a $500 bounty on make.fun, where you can earn money making clips with AI: https://make.fun/bounty/gta6-clipper-01
-makefun-rain-grain-bistro
+Made by my AI agent for a $500 bounty in the competition, where you can earn money making clips with AI: 
+entry-rain-grain-bistro
 #GTA6 #GTAVI #Shorts
 
 ## Run it locally
@@ -64,7 +60,7 @@ makefun-rain-grain-bistro
 `main.ts` (Node 22, standard library only) copies `VIDEO.json` from this repository to the output directory. That is all the program has to do. The entry is the video itself.
 
 ```sh
-mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
+mkdir -p out && entrykit_BOT_DIR=. entrykit_OUTPUT_DIR=out node main.ts
 ```
 
 `out/VIDEO.json` is then byte for byte this directory's `VIDEO.json`.
